@@ -1,0 +1,2 @@
+# MYNTRA-CLONE
+tech stack: HTML, CSS, JAVASCRIPT
